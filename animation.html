@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        /* .animation {
+            height: 200px;
+            width: 250px;
+            background-color: aquamarine;
+            animation-name: background;
+            animation-duration: 6s;
+            animation-delay: 1s;
+            animation-timing-function: ease-in;
+            animation-fill-mode: forwards;
+            animation-iteration-count: infinite;
+
+        } */
+
+        /* background */
+        /* @keyframes background {
+            from {
+                background-color: rgb(46, 107, 87);
+            }
+
+            to {
+                background-color: rgb(9, 59, 42);
+            }
+        } */
+
+        /* div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation-name: myAnimation;
+            animation-duration: 4s;
+            animation-delay: -2s;
+            animation-iteration-count:3;
+
+        } */
+
+        /* @keyframes myAnimation {
+            0% {
+                background-color: red;
+            }
+
+            25% {
+                background-color: yellow;
+            }
+
+            50% {
+                background-color: blue;
+            }
+
+            100% {
+                background-color: green;
+            }
+        } */
+
+div {
+  width: 200px;
+  height: 200px;
+  /* background-color: red; */
+  background-image: url(https://tse2.mm.bing.net/th/id/OIP.BD9cf1eaFBIVQLMXThVtLgHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-size: 100% 100%;
+  position: relative;
+  /* animation-name: myAnimation;
+  animation-duration: 12s;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function:linear ; */
+  animation: myAnimation 12s 0s infinite ease forwards;
+}
+
+@keyframes myAnimation {
+  0%   {
+    /* background-color:red; left:0px; top:0px; */
+    background-image: url(https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70);
+    background-size: 100% 100%;
+}
+  25%  {
+    /* background-color:yellow; left:200px; top:0px; */
+    background-image: url(https://picjumbo.com/wp-content/uploads/beautiful-nature-scenery-free-photo-2210x1473.jpg);
+    background-size: 100% 100%;
+}
+  50%  {
+    /* background-color:blue; left:200px; top:200px; */
+    background-image: url(https://static.vecteezy.com/system/resources/previews/030/258/039/large_2x/beautiful-nature-wallpaper-hd-wallpaper-ai-generated-free-photo.jpg);
+    background-size: 100% 100%;
+}
+  75%  {
+    /* background-color:green; left:0px; top:200px; */
+    background-image: url(https://static.vecteezy.com/system/resources/previews/013/951/373/large_2x/awesome-nature-landscape-beautiful-scene-with-high-tatra-mountain-peaks-stones-in-mountain-lake-calm-lake-water-reflection-colorful-sunset-sky-amazing-nature-background-autumn-adventure-hiking-photo.jpg);
+    background-size: 100% 100%;
+}
+  100% {
+    /* background-color:red; left:0px; top:0px; */
+    background-image: url(https://wallup.net/wp-content/uploads/2015/12/74165-nature-HDR-river-trees-mountain-landscape.jpg);
+    background-size: 100% 100%;
+}
+}
+</style>
+
+
+</head>
+
+<body>
+    <div class="myAnimation"></div>
+</body>
+
+</html>
